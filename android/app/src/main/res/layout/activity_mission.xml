@@ -315,9 +315,16 @@
             android:layout_height="52dp"
             android:layout_marginStart="8dp"
             android:layout_weight="1"
+            android:maxLines="1"
+            android:ellipsize="none"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
             android:text="Tester"
             android:textColor="@color/p_cream"
             android:textStyle="bold"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="11sp"
+            app:autoSizeMaxTextSize="16sp"
             app:strokeColor="@color/p_cream" />
 
         <com.google.android.material.button.MaterialButton
@@ -325,10 +332,18 @@
             android:layout_width="0dp"
             android:layout_height="52dp"
             android:layout_marginStart="8dp"
-            android:layout_weight="1.2"
+            android:layout_weight="1.3"
+            android:maxLines="1"
+            android:ellipsize="none"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
             android:text="Soumettre"
             android:textColor="@color/p_deep"
             android:textStyle="bold"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="11sp"
+            app:autoSizeMaxTextSize="16sp"
             app:backgroundTint="@color/p_cream" />
+
     </LinearLayout>
 </LinearLayout>
