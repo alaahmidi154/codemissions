@@ -25,7 +25,7 @@ Players write real code on their phone, which is graded in a **secure Docker san
 
 ---
 
-## 💡 The idea
+##  The idea
 
 Most beginners quit programming because exercises feel like homework and error messages feel like insults. CodeMissions turns practice into a game. Missions are laid out on a **roadmap**, every success gives **XP**, and when code fails, the app **highlights the exact line** and explains the error in plain French, with up to **3 progressive hints**.
 
@@ -43,7 +43,7 @@ The hard part is running untrusted code from strangers on a server. Every submis
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 <!-- Put phone screenshots in docs/screenshots/ with these names, then delete this comment. -->
 <p align="center">
@@ -63,12 +63,12 @@ The hard part is running untrusted code from strangers on a server. Every submis
 
 ---
 
-## ✨ Features
+##  Features
 
 <table>
 <tr>
-<th width="50%">🎮 Player</th>
-<th width="50%">🛡️ Admin (teacher)</th>
+<th width="50%"> Player</th>
+<th width="50%">Admin (teacher)</th>
 </tr>
 <tr>
 <td valign="top">
@@ -98,7 +98,7 @@ The hard part is running untrusted code from strangers on a server. Every submis
 </tr>
 </table>
 
-### 🏆 Gamification rules
+### Gamification rules
 
 | Rule | Detail |
 |---|---|
@@ -118,7 +118,7 @@ The hard part is running untrusted code from strangers on a server. Every submis
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#500071','primaryTextColor':'#EEE3B0','primaryBorderColor':'#8A2A78','lineColor':'#8A2A78','secondaryColor':'#EEE3B0','tertiaryColor':'#F7F1D6','actorBkg':'#500071','actorTextColor':'#EEE3B0','actorBorder':'#290044','signalColor':'#8A2A78','signalTextColor':'#8A2A78','labelBoxBkgColor':'#EEE3B0','labelTextColor':'#290044','loopTextColor':'#290044','noteBkgColor':'#EEE3B0','attributeBackgroundColorOdd':'#3D0057','attributeBackgroundColorEven':'#500071','textColor':'#290044','edgeLabelBackground':'#290044','rowOdd':'#3D0057','rowEven':'#500071','fontFamily':'Trebuchet MS'}}}%%
@@ -156,7 +156,7 @@ sequenceDiagram
 
 ---
 
-## 🔒 Sandbox security
+##  Sandbox security
 
 Running strangers' code is the riskiest part of the project. Each test case runs in its **own disposable container** built from a minimal, **non-root** image (`python:3.11-slim`, uid 10001):
 
@@ -177,7 +177,7 @@ Run the whole suite with `sandbox\tests\run_all.bat`.
 
 ---
 
-## 🧰 Tech stack
+##  Tech stack
 
 | Layer | Technologies |
 |---|---|
@@ -190,7 +190,7 @@ Run the whole suite with `sandbox\tests\run_all.bat`.
 
 ---
 
-## 📡 API
+##  API
 
 Interactive docs are available at **`/scalar/v1`** while the API runs.
 
@@ -236,7 +236,7 @@ Interactive docs are available at **`/scalar/v1`** while the API runs.
 
 ---
 
-## 🚀 Getting started
+##  Getting started
 
 **Requirements:** Docker Desktop · PostgreSQL · .NET 10 SDK · Android Studio
 
@@ -285,10 +285,10 @@ Open `android/` in Android Studio and press ▶ Run. The app calls `http://local
 **Make yourself admin:** register in the app, then run
 `UPDATE "Utilisateur" SET "Role"='admin' WHERE "Email"='you@example.com';` and log in again.
 
-> **⚡ One-click demo (Windows):** start Docker Desktop and double-click `scripts\start-demo.bat`. The first time, run `scripts\open-firewall.bat` as administrator. See [`docs/DEMO.md`](docs/DEMO.md).
+> ** One-click demo (Windows):** start Docker Desktop and double-click `scripts\start-demo.bat`. The first time, run `scripts\open-firewall.bat` as administrator. See [`docs/DEMO.md`](docs/DEMO.md).
 
 <details>
-<summary><b>🧪 Try it: example mission to create as admin</b></summary>
+<summary><b> Try it: example mission to create as admin</b></summary>
 
 **Carré d'un nombre** · Débutant · 40 XP
 
@@ -302,7 +302,7 @@ Open `android/` in Android Studio and press ▶ Run. The app calls `http://local
 
 ---
 
-## 📁 Project structure
+##  Project structure
 
 ```
 codemissions/
@@ -314,11 +314,11 @@ codemissions/
 └── docs/             # Demo guide, UML, screenshots
 ```
 
-## 🌿 Git workflow
+##  Git workflow
 
 Features are built on `feat/*` branches and merged into `dev` through pull requests. `main` holds the stable version, and releases are tagged (`v1.0.0`). Commits follow [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `docs:`).
 
-## 🗺️ Roadmap
+##  Roadmap
 <!-- Suggestions: keep only what you actually plan to do -->
 
 - [ ] More missions and a lesson card before each level
